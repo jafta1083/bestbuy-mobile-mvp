@@ -2,7 +2,7 @@ from flask import Flask
 
 from config import Config
 from database import db
-from routes import register_routes
+from routes import register_blueprints
 
 
 def create_app():
@@ -15,7 +15,7 @@ def create_app():
 
     db.init_app(app)
 
-    register_routes(app)
+    register_blueprints(app)
 
     return app
 
